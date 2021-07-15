@@ -77,7 +77,6 @@ target/
 celerybeat-schedule
 
 # dotenv
-.env
 
 # virtualenv
 venv/
@@ -103,3 +102,5 @@ wikidataSpider/TrainDataBaseOnWiki/train_data*.txt
 relationExtraction/data/*.txt
 demo/.idea/*
 .idea/*
+config.bat
+node_modules
